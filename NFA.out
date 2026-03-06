@@ -1,0 +1,32 @@
+Cuvant vid (!): false
+
+Suntem in starile: { q0 }
+Citim simbolul: a
+Cuvant respins
+false
+
+Suntem in starile: { q0 }
+Citim simbolul: ab
+Cuvant acceptat
+true
+
+Suntem in starile: { q0 }
+Citim simbolul: b
+Blocaj: Nu mai exista tranzitii posibile.
+Cuvant respins
+false
+
+Suntem in starile: { q0 }
+Citim simbolul: ab
+Suntem in starile: { q1 }
+Citim simbolul: b
+Cuvant acceptat
+true
+
+Suntem in starile: { q0 }
+Citim simbolul: a
+Suntem in starile: { q0 q2 }
+Citim simbolul: a
+Cuvant respins
+false
+
